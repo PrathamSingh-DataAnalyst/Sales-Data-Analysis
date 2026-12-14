@@ -606,7 +606,6 @@ print("Average Order Value:", round(average_order_value, 2))
 
 
 # STEP: FINAL BUSINESS INSIGHTS & RECOMMENDATIONS
-
 print("----- BUSINESS INSIGHTS & RECOMMENDATIONS -----")
 
 print("1. CATEGORY PERFORMANCE")
