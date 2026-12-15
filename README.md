@@ -1,24 +1,24 @@
-#Sales Data Analysis Project
+## Sales Data Analysis Project
 
-#Project Overview
+## Project Overview
 This project focuses on analyzing sales data to identify business trends, customer behavior, product performance, and profitability.
 The objective is to extract meaningful business insights using Python and data analysis techniques.
 
-#Dataset Information
+## Dataset Information
 - Total Records: 9,994
 - Total Columns: 21
 - Dataset Period: 2014–2017
 - Categories: Furniture, Office Supplies, Technology
 - Regions: Central, East, South, West
 
-#Tools & Technologies
+## Tools & Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - VS Code
 
-#Project Workflow
+## Project Workflow
 
 1. Data Loading and Exploration
 2. Data Cleaning and Validation
@@ -32,7 +32,7 @@ The objective is to extract meaningful business insights using Python and data a
 10. Customer Segmentation
 11. Business Insights and Recommendations
 
-#Key Business Metrics
+## Key Business Metrics
 
 | Metric | Result |
 |---|---:|
@@ -43,7 +43,7 @@ The objective is to extract meaningful business insights using Python and data a
 | Profit Margin | 12.47% |
 | Average Order Value | 458.61 |
 
-#Key Findings
+## Key Findings
 
 - Technology generated the highest category sales and profit.
 - Furniture recorded the lowest category profit.
@@ -52,7 +52,7 @@ The objective is to extract meaningful business insights using Python and data a
 - Some discount groups recorded negative profits.
 - Sales and profit showed a positive correlation of approximately 0.48.
 
-#Business Recommendations
+## Business Recommendations
 
 - Focus on high-performing Technology products.
 - Review Furniture pricing and profitability.
@@ -60,7 +60,8 @@ The objective is to extract meaningful business insights using Python and data a
 - Improve customer retention strategies.
 - Review discount policies to protect profit margins.
 
-#Conclusion
+## Conclusion
+
 This project demonstrates how Python can be used to analyze business data, identify trends, evaluate profitability, and generate actionable business recommendations.
 The project helped develop practical skills in data cleaning, exploratory data analysis, statistical analysis, visualization, and business analytics.
 
